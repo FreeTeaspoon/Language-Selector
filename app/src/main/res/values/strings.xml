@@ -15,9 +15,9 @@
     <string name="force_stop_completed">Force stopped</string>
     <string name="force_stop_failed">Could not force stop the app</string>
     <string name="permissions_required">Permissions required</string>
-    <string name="shizuku_required">This app requires Shizuku, please install and start Shizuku, after granting Shizuku permissions to this app, you can proceed.</string>
+    <string name="shizuku_required">Shizuku is required. Install and start Shizuku, then grant access to continue.</string>
     <string name="app_list_permission_required">App list permission required</string>
-    <string name="app_list_permission_message">Allow access to the installed-app list in system settings so Language Selector can display and manage apps.</string>
+    <string name="app_list_permission_message">Allow installed-app list access in system settings to view and manage apps.</string>
     <string name="open_settings">Open settings</string>
     <string name="retry">Retry</string>
     <string name="open_shizuku">Open Shizuku</string>
@@ -69,6 +69,6 @@
     <string name="refresh_complete">Refresh complete</string>
     <string name="refreshing_app_states">Refreshing app states…</string>
     <string name="locale_applied">Language changed to %1$s</string>
-    <string name="locale_apply_failed">Could not change the app language. Check that Shizuku or root access is available, then try again.</string>
+    <string name="locale_apply_failed">Could not change app language. Check Shizuku or root access and try again.</string>
     <string name="selected">Selected</string>
 </resources>

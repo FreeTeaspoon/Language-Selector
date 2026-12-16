@@ -16,9 +16,9 @@
     <string name="force_stop_completed">App forçado a parar</string>
     <string name="force_stop_failed">Não foi possível forçar a parada do app</string>
     <string name="permissions_required">Permissões necessárias</string>
-    <string name="shizuku_required">É necessário o Shizuku, por favor instale e inicie o Shizuku, depois que as permissões do Shizuku forem concecidas ao app, será possível continuar.</string>
+    <string name="shizuku_required">O Shizuku é necessário. Instale, inicie o Shizuku e conceda acesso para continuar.</string>
     <string name="app_list_permission_required">Permissão para a lista de apps necessária</string>
-    <string name="app_list_permission_message">Permita o acesso à lista de apps instalados nas configurações do sistema para que o Language Selector possa exibir e gerenciar os apps.</string>
+    <string name="app_list_permission_message">Permita acesso à lista de apps instalados nas configurações do sistema para exibir e gerenciar apps.</string>
     <string name="open_settings">Abrir configurações</string>
     <string name="retry">Tentar novamente</string>
     <string name="open_shizuku">Abrir Shizuku</string>
@@ -69,6 +69,6 @@
     <string name="refresh_complete">Atualização concluída</string>
     <string name="refreshing_app_states">Atualizando estados dos apps…</string>
     <string name="locale_applied">Idioma alterado para %1$s</string>
-    <string name="locale_apply_failed">Não foi possível alterar o idioma do app. Verifique se o Shizuku ou o acesso root está disponível e tente novamente.</string>
+    <string name="locale_apply_failed">Não foi possível alterar o idioma. Verifique o acesso ao Shizuku ou root e tente novamente.</string>
     <string name="selected">Selecionado</string>
 </resources>

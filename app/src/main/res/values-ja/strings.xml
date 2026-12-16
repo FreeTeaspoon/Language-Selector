@@ -16,9 +16,9 @@
     <string name="force_stop_completed">強制停止しました</string>
     <string name="force_stop_failed">アプリを強制停止できませんでした</string>
     <string name="permissions_required">必要な許可</string>
-    <string name="shizuku_required">このアプリにはShizukuが必要です。Shizukuをインストールしてから起動し、Shizukuにこのアプリへのアクセス許可を与えた後、次に進んでください。</string>
+    <string name="shizuku_required">Shizukuが必要です。Shizukuをインストールして起動し、アクセスを許可してから続行してください。</string>
     <string name="app_list_permission_required">アプリ一覧の許可が必要です</string>
-    <string name="app_list_permission_message">インストール済みアプリの一覧へのアクセスをシステム設定で許可すると、Language Selectorでアプリを表示・管理できます。</string>
+    <string name="app_list_permission_message">アプリを表示して管理するには、システム設定でインストール済みアプリ一覧へのアクセスを許可してください。</string>
     <string name="open_settings">設定を開く</string>
     <string name="retry">再試行</string>
     <string name="open_shizuku">Shizukuを開く</string>
@@ -69,6 +69,6 @@
     <string name="refresh_complete">更新完了</string>
     <string name="refreshing_app_states">アプリの状態を更新中…</string>
     <string name="locale_applied">アプリの言語を%1$sに変更しました</string>
-    <string name="locale_apply_failed">アプリの言語を変更できませんでした。Shizukuまたはrootアクセスが利用できることを確認して、もう一度お試しください。</string>
+    <string name="locale_apply_failed">アプリの言語を変更できませんでした。Shizukuまたはroot権限を確認して再試行してください。</string>
     <string name="selected">選択中</string>
 </resources>

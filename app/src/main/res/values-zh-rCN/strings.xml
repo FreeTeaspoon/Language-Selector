@@ -16,9 +16,9 @@
     <string name="force_stop_completed">已强行停止</string>
     <string name="force_stop_failed">无法强行停止此应用</string>
     <string name="permissions_required">需要权限</string>
-    <string name="shizuku_required">该应用需要 Shizuku,请安装并启动 Shizuku,获得 Shizuku 权限后,你可以继续</string>
+    <string name="shizuku_required">需要 Shizuku。请安装并启动 Shizuku，授权后即可继续。</string>
     <string name="app_list_permission_required">需要应用列表权限</string>
-    <string name="app_list_permission_message">请在系统设置中允许访问已安装应用列表，以便 Language Selector 显示和管理应用。</string>
+    <string name="app_list_permission_message">请在系统设置中允许访问已安装应用列表，以查看和管理应用。</string>
     <string name="open_settings">打开设置</string>
     <string name="retry">重试</string>
     <string name="open_shizuku">打开 Shizuku</string>
@@ -69,6 +69,6 @@
     <string name="refresh_complete">刷新完成</string>
     <string name="refreshing_app_states">正在刷新应用状态…</string>
     <string name="locale_applied">已将语言更改为 %1$s</string>
-    <string name="locale_apply_failed">无法更改应用语言。请确认 Shizuku 或 root 权限可用后重试。</string>
+    <string name="locale_apply_failed">无法更改应用语言。请检查 Shizuku 或 root 权限后重试。</string>
     <string name="selected">已选择</string>
 </resources>
